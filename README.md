@@ -1,7 +1,8 @@
 ﻿### Hi there 👋
 
-I'm Abigael — a Data Scientist and IoT/Embedded Systems Engineer.
+I'm Abigael — IoT/Embedded Systems Engineer here and a Data Scientist 
 
-- 🔭 Working on: Google WAXAL ASR Challenge (Lingala, Shona, Luganda)
-- 🌱 Learning: Advanced ML, PCB design with Altium
+- 🔭 Working on: Data Science challenges and projects
+                 IOT projects
+- 🌱 Learning: Advancing my skills in the fields, learning never stops
 - 📫 Reach me: abbynaila26@gmail.com
